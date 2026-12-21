@@ -1,26 +1,36 @@
 # 莫奈花园 · Monet Garden
 
-基于 Unity 与 3D Gaussian Splatting 的花园交互体验，包含Windows键鼠版与独立PICO头显版：旋转地球选择吉维尼，阅读花园与印象派引导，进入花园探索，在近似画家观察点停留注视，观看花园转化为颜料与画作，再自动返回地球。
+基于 Unity 与 3D Gaussian Splatting 的沉浸式艺术探索体验。
 
-本页对应本地工程 **111**，于 **2026-10-25** 使用 Unity **2022.3.62f3c1** 实际运行、截图并重新构建。本仓库同时整理 **111 Windows键鼠版** 与独立的 **MonetGarden_PICO头显版**。作者已确认PICO适配和真机验证完成；本次另核对了PICO APK与已保存设备日志。[PICO说明与证据](PICO/README.md)。
+## Windows x64 · 2026-12-19
 
-![当前花园实机画面](Documentation/Screenshots111/07_Explore.png)
+**[下载 Windows 键鼠版（132 MB）](https://github.com/Elena9931/monet-garden-vr/releases/download/v0.2.0/MonetGarden-Windows-x64-20261219.zip)** · [发布页](https://github.com/Elena9931/monet-garden-vr/releases/tag/v0.2.0) · [SHA-256 校验清单](https://github.com/Elena9931/monet-garden-vr/releases/download/v0.2.0/SHA256SUMS.txt)
 
-## 下载与运行
+完整解压后运行 `MonetGarden.exe`，保留同目录下的所有文件和文件夹。无需头显。
 
-在 [Releases](https://github.com/Elena9931/monet-garden-vr/releases) 选择标注 **111 / 2026-10-25** 的 Windows 包，完整解压后运行 `MonetGardenVR.exe`。保留同目录的 `MonetGardenVR_Data`、`MonoBleedingEdge`、UnityPlayer.dll 等全部文件。程序窗口标题为 `111`。
+从地球上选择吉维尼，跟随莫奈的英文对话走进水园。试着在清晨、正午和黄金时刻观察池塘，再走到岸边的金色观察点，面向日本桥保持视角约 3 秒。花园会逐渐变成与所选光线对应的画作，随后自动返回地球。
 
-原老师仓库的 `v0.1.0 / MonetGardenVR_Windows_Final.zip` 是历史构建，不能代表本页的新流程。新发布结果以 Release 实际附件为准。
+- WASD 移动，鼠标转向，Shift 奔跑，Esc 暂停。
+- 按 T 打开光线钟盘，或按 1 / 2 / 3 切换光线。按 X 可再次打开导览。
 
-本次测试环境为 Windows、RTX 4070 Laptop GPU、Direct3D 12。其他显卡未在本次Windows测试覆盖。PICO版另有设备事件证据，不将桌面显卡结果作为头显性能结论。
+**本次仅更新 Windows 体验包。** 新交互尚未移植到 PICO 4 Ultra，也未进行本次更新的头显实测。
 
-快速下载：[Windows ZIP](https://github.com/Elena9931/monet-garden-vr/releases/download/v0.2.0/MonetGarden111_Windows_2026-10-25.zip) · [PICO APK](https://github.com/Elena9931/monet-garden-vr/releases/download/v0.2.0/MonetGarden_PICO4_FieldFix_20261011.apk) · [两个版本源码包](https://github.com/Elena9931/monet-garden-vr/releases/download/v0.2.0/MonetGarden_Windows_and_PICO_Source_2026-10-25.zip)。
+## 历史版本与源码
 
-## PICO 头显版
+- [PICO 4 APK · 2026-10-11](https://github.com/Elena9931/monet-garden-vr/releases/download/v0.2.0/MonetGarden_PICO4_FieldFix_20261011.apk) 为 0.1.2-fieldfix（ARM64）。原有真机记录仅适用于该 APK。详见 [PICO 说明](PICO/README.md) 和 [设备记录](Documentation/PICO_READINESS.md)。
+- [Windows 与 PICO 源码快照 · 2026-10-25](https://github.com/Elena9931/monet-garden-vr/releases/download/v0.2.0/MonetGarden_Windows_and_PICO_Source_2026-10-25.zip) 不包含 12 月的 Windows 更新。重建旧工程需恢复有许可的 3DGS-VFX、PICO SDK 和集成配置。
+
+## PICO 头显版（历史版本）
 
 从同一Releases下载 `MonetGarden_PICO4_FieldFix_20261011.apk`（0.1.2-fieldfix，ARM64）。独立工程在 [PICO/](PICO/README.md)，具有头部追踪、控制器射线与世界空间引导。左摇杆移动/入口旋转，右摇杆30°转向，扳机选择，A/X重新居中或开关引导。
 
 作者已确认完成PICO适配与真机验证；保存日志记录了一次完整设备循环，原作停留10.0449秒。本次没有重新连接头显录屏，以下16张新截图全部属于Windows111。PICO版使用262144点移动端副本，不能把桌面画面直接当作头显画质。[完整状态](Documentation/PICO_READINESS.md)。
+
+## Windows 111 历史档案 · 2026-10-25
+
+> 以下流程、按键、截图和构建说明仅对应 10 月工程。测试环境为 Windows、RTX 4070 Laptop GPU、Direct3D 12。12 月的体验请参考页首说明。
+
+![10 月 Windows 体验画面](Documentation/Screenshots111/07_Explore.png)
 
 ## Windows 完整体验顺序
 
